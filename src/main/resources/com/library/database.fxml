@@ -1,0 +1,265 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.RadioButton?>
+<?import javafx.scene.control.SplitPane?>
+<?import javafx.scene.control.Tab?>
+<?import javafx.scene.control.TabPane?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.ToggleGroup?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<TabPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="484.0" prefWidth="722.0" tabClosingPolicy="UNAVAILABLE" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.library.controllers.MainController">
+  <tabs>
+    <Tab text="Nomiin san">
+      <content>
+        <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0">
+               <children>
+                  <SplitPane dividerPositions="0.2749722530521642" layoutY="-2.0" prefHeight="462.0" prefWidth="722.0">
+                    <items>
+                      <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="160.0" prefWidth="100.0">
+                           <children>
+                              <VBox prefHeight="458.0" prefWidth="196.0" spacing="10.0">
+                                 <padding>
+                                    <Insets bottom="15.0" left="15.0" right="15.0" top="15.0" />
+                                 </padding>
+                                 <children>
+                                    <Label text="Nomiin Burtgel:">
+                                       <font>
+                                          <Font name="Arial Bold" size="18.0" />
+                                       </font>
+                                    </Label>
+                                    <Label text="Nomiin ner:">
+                                       <font>
+                                          <Font name="Arial Italic" size="12.0" />
+                                       </font>
+                                    </Label>
+                                    <TextField fx:id="nomiinner" prefHeight="26.0" prefWidth="175.0">
+                                       <VBox.margin>
+                                          <Insets />
+                                       </VBox.margin></TextField>
+                                    <Label text="Zohiolch:">
+                                       <font>
+                                          <Font name="Arial Italic" size="12.0" />
+                                       </font>
+                                    </Label>
+                                    <TextField fx:id="zohiolch" />
+                                    <Label text="ISBN:">
+                                       <font>
+                                          <Font name="Arial Italic" size="12.0" />
+                                       </font>
+                                    </Label>
+                                    <TextField fx:id="ISBN" />
+                                    <Label text="Too shirheg:">
+                                       <font>
+                                          <Font name="Arial Italic" size="12.0" />
+                                       </font>
+                                    </Label>
+                                    <TextField fx:id="Shirheg" />
+                                    <Button mnemonicParsing="false" onAction="#NEMEHbutton" text="Nemeh">
+                                       <font>
+                                          <Font name="Arial Bold Italic" size="12.0" />
+                                       </font>
+                                    </Button>
+                                 </children>
+                              </VBox>
+                           </children>
+                        </AnchorPane>
+                      <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="160.0" prefWidth="100.0">
+                           <children>
+                              <VBox layoutX="-1.0" prefHeight="456.0" prefWidth="524.0" spacing="10.0">
+                                 <padding>
+                                    <Insets bottom="15.0" left="15.0" right="15.0" top="15.0" />
+                                 </padding>
+                                 <children>
+                                    <HBox prefHeight="45.0" prefWidth="369.0">
+                                       <children>
+                                          <Label prefHeight="16.0" prefWidth="42.0" text="Haih:" HBox.hgrow="ALWAYS">
+                                             <HBox.margin>
+                                                <Insets bottom="15.0" left="15.0" right="15.0" top="15.0" />
+                                             </HBox.margin>
+                                             <font>
+                                                <Font name="Arial Bold" size="14.0" />
+                                             </font>
+                                          </Label>
+                                          <TextField fx:id="haih" prefHeight="26.0" prefWidth="393.0">
+                                             <HBox.margin>
+                                                <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+                                             </HBox.margin>
+                                          </TextField>
+                                       </children>
+                                    </HBox>
+                                    <TableView fx:id="tableBook" prefHeight="200.0" prefWidth="200.0" VBox.vgrow="ALWAYS">
+                                      <columns>
+                                        <TableColumn fx:id="colId" prefWidth="28.000000178813934" text="№" />
+                                        <TableColumn fx:id="colTitle" prefWidth="88.79998397827148" text="Nom ner" />
+                                          <TableColumn fx:id="colAuthor" prefWidth="95.20001220703125" text="Zohiolch" />
+                                          <TableColumn fx:id="colIsbn" prefWidth="148.8000030517578" text="ISBN" />
+                                          <TableColumn fx:id="colQuantity" prefWidth="60.0" text="Niit too" />
+                                          <TableColumn fx:id="colAv" prefWidth="72.0" text="Avah too" />
+                                      </columns>
+                                    </TableView>
+                                 </children>
+                              </VBox>
+                           </children>
+                        </AnchorPane>
+                    </items>
+                  </SplitPane>
+               </children></AnchorPane>
+      </content>
+    </Tab>
+    <Tab text="unshigchiin medeelel">
+      <content>
+        <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0">
+               <children>
+                  <SplitPane dividerPositions="0.29797979797979796" prefHeight="455.0" prefWidth="722.0">
+                    <items>
+                      <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="454.0" prefWidth="160.0">
+                           <children>
+                              <VBox layoutX="-2.0" prefHeight="454.0" prefWidth="218.0" spacing="10.0">
+                                 <padding>
+                                    <Insets bottom="15.0" left="15.0" right="15.0" top="15.0" />
+                                 </padding>
+                                 <children>
+                                    <Label text="Unshigchiin burtgel:">
+                                       <font>
+                                          <Font name="Arial Bold" size="18.0" />
+                                       </font>
+                                    </Label>
+                                    <Label text="Ovog:">
+                                       <font>
+                                          <Font name="Arial Italic" size="12.0" />
+                                       </font>
+                                    </Label>
+                                    <TextField fx:id="ovogner" prefHeight="26.0" prefWidth="175.0">
+                                       <VBox.margin>
+                                          <Insets />
+                                       </VBox.margin>
+                                    </TextField>
+                                    <Label text="Ner:">
+                                       <font>
+                                          <Font name="Arial Italic" size="12.0" />
+                                       </font>
+                                    </Label>
+                                    <TextField fx:id="Nerrr" />
+                                    <Label text="Utasnii dugaar:">
+                                       <font>
+                                          <Font name="Arial Italic" size="12.0" />
+                                       </font>
+                                    </Label>
+                                    <TextField fx:id="Utasniidugaar" />
+                                    <Label text="Mail hayg:">
+                                       <font>
+                                          <Font name="Arial Italic" size="12.0" />
+                                       </font>
+                                    </Label>
+                                    <TextField fx:id="Mail" />
+                                    <Button mnemonicParsing="false" onAction="#buttonNEMEH" text="Nemeh">
+                                       <font>
+                                          <Font name="Arial Bold Italic" size="12.0" />
+                                       </font>
+                                    </Button>
+                                 </children>
+                              </VBox>
+                           </children>
+                        </AnchorPane>
+                      <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="160.0" prefWidth="100.0">
+                           <children>
+                              <VBox layoutX="-2.0" layoutY="-1.0" prefHeight="454.0" prefWidth="504.0" spacing="10.0">
+                                 <padding>
+                                    <Insets bottom="15.0" left="15.0" right="15.0" top="15.0" />
+                                 </padding>
+                                 <children>
+                                    <HBox prefHeight="51.0" prefWidth="487.0">
+                                       <children>
+                                          <Label prefHeight="16.0" prefWidth="42.0" text="Haih:" HBox.hgrow="ALWAYS">
+                                             <HBox.margin>
+                                                <Insets bottom="15.0" left="15.0" right="15.0" top="15.0" />
+                                             </HBox.margin>
+                                             <font>
+                                                <Font name="Arial Bold" size="14.0" />
+                                             </font>
+                                          </Label>
+                                          <TextField fx:id="burtgelhaih" prefHeight="26.0" prefWidth="393.0">
+                                             <HBox.margin>
+                                                <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+                                             </HBox.margin>
+                                          </TextField>
+                                       </children>
+                                    </HBox>
+                                    <TableView fx:id="tableburtgel" prefHeight="376.0" prefWidth="474.0">
+                                       <columns>
+                                          <TableColumn fx:id="colmember_id" prefWidth="28.000000178813934" text="№" />
+                                          <TableColumn fx:id="colSurname" prefWidth="67.19995880126953" text="Овог" />
+                                          <TableColumn fx:id="colName" prefWidth="93.60003662109375" text="Нэр" />
+                                          <TableColumn fx:id="colPhone" prefWidth="99.199951171875" text="Утасны дугаар" />
+                                          <TableColumn fx:id="colEmail" prefWidth="79.99993896484375" text="Майл" />
+                                          <TableColumn fx:id="colreg_date" prefWidth="103.19989013671875" text="Он сар" />
+                                       </columns>
+                                    </TableView>
+                                 </children>
+                              </VBox>
+                           </children>
+                        </AnchorPane>
+                    </items>
+                  </SplitPane>
+               </children></AnchorPane>
+      </content>
+    </Tab>
+      <Tab text="nomiin turees">
+         <content>
+            <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0">
+               <children>
+                  <VBox layoutX="1.0" layoutY="-1.0" prefHeight="456.0" prefWidth="722.0" spacing="10.0">
+                     <children>
+                        <HBox prefHeight="100.0" prefWidth="200.0" spacing="10.0">
+                           <padding>
+                              <Insets bottom="15.0" left="15.0" right="15.0" top="15.0" />
+                           </padding>
+                           <children>
+                              <Button mnemonicParsing="false" onAction="#tureesleh" prefHeight="39.0" prefWidth="114.0" text="Ном Түрээслэх">
+                                 <font>
+                                    <Font name="Arial Bold" size="12.0" />
+                                 </font>
+                              </Button>
+                              <Button mnemonicParsing="false" onAction="#butsaah" prefHeight="39.0" prefWidth="114.0" text="Ном Буцаах">
+                                 <font>
+                                    <Font name="Arial Bold" size="12.0" />
+                                 </font>
+                              </Button>
+                              <RadioButton fx:id="radioall" mnemonicParsing="false" prefHeight="40.0" prefWidth="88.0" text="Бүгд">
+                                 <toggleGroup>
+                                    <ToggleGroup fx:id="filterGroup" />
+                                 </toggleGroup>
+                              </RadioButton>
+                              <RadioButton fx:id="radiohetersen" mnemonicParsing="false" prefHeight="40.0" prefWidth="126.0" text="Хугацаа хэтэрсэн" toggleGroup="$filterGroup" />
+                           </children>
+                        </HBox>
+                        <TableView fx:id="tablerental" prefHeight="362.0" prefWidth="722.0">
+                          <columns>
+                            <TableColumn fx:id="colRentid" prefWidth="36.80001562833786" text="№" />
+                            <TableColumn fx:id="colRead" prefWidth="91.1999626159668" text="Уншигч" />
+                              <TableColumn fx:id="colBookname" prefWidth="107.20001220703125" text="Номын нэр" />
+                              <TableColumn fx:id="colRentday" prefWidth="130.40000915527344" text="Түрээсэлсэн өдөр" />
+                              <TableColumn fx:id="colReturnday" prefWidth="104.79998779296875" text="Буцаах өдөр" />
+                              <TableColumn fx:id="colReturnedday" prefWidth="103.19992065429688" text="Буцаасан өдөр" />
+                              <TableColumn fx:id="colTuluv" prefWidth="114.39990234375" text="Төлөв" />
+                          </columns>
+                        </TableView>
+                     </children>
+                     <padding>
+                        <Insets bottom="15.0" left="15.0" right="15.0" top="15.0" />
+                     </padding>
+                  </VBox>
+               </children></AnchorPane>
+         </content>
+      </Tab>
+  </tabs>
+</TabPane>
